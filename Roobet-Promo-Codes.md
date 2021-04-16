@@ -7,7 +7,7 @@ This is possible with ![Roobet promo codes](https://silverhanna.com/wp-content/u
 
 All you need is to register in the bitcoin casino and enter Roobet promotional code to get some money to your balance!
 
-Use promo code SILVERHANNA to get your bonuses.
+Use promo code Roo777 to get your bonuses more info about Roobet [here](https://silverhanna.com/how-to-play-roobet-in-california-texas-usa/).
 
 
 And you can play!
