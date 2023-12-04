@@ -1,13 +1,13 @@
 ## Roobet Promotional Codes
-Would you like to play bitcoin casino [Roobet](https://roobet.com/?ref=5btc) for free?
+Would you like to play bitcoin casino [Roobet](https://wincrypto.club/goto/roobet/) for free?
 
 You do not need to spend any money.
 
 This is possible with ![Roobet promo codes](https://silverhanna.com/wp-content/uploads/2021/01/roobet-australia-1-1-1024x576.jpg) – no deposit coupon codes.
 
-All you need is to register in the [Roobet](https://roobet.com/?ref=5btc) bitcoin casino and enter Roobet promotional code to get some money to your balance!
+All you need is to register in the [Roobet](https://wincrypto.club/goto/roobet/) bitcoin casino and enter Roobet promotional code to get some money to your balance!
 
-Use promo code **5btc** to get your bonuses more info about Roobet [here](https://silverhanna.com/how-to-play-roobet-in-california-texas-usa/).
+Use promo code to get your bonuses more info about Roobet [here](https://silverhanna.com/how-to-play-roobet-in-california-texas-usa/).
 
 
 And you can play!
